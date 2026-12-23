@@ -1,3 +1,7 @@
+#DEPRICATED 
+
+Most OS's now have this or similar functionality baked into the OS. 
+
 # SimpleWeatherTray
 `C#` `GTK` `Plugin-Architecture` `Desktop-Application`
 
